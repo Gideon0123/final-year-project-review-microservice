@@ -125,7 +125,7 @@ public class ReviewServiceImpl implements ReviewService {
                 .reviewerId(request.getReviewerId())
                 .authorId(paper.getAuthorId())
                 .status(ReviewStatus.PENDING_INVITATION)
-                .deadline(deadlineService.calculateDeadline())
+                .deadline(request.getDeadline())
                 .reviewRound(
                         reviewRoundService.getCurrentRound(
                                 request.getPaperId()

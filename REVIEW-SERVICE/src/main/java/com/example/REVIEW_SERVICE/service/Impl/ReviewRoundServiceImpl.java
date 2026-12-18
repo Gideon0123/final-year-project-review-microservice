@@ -17,7 +17,7 @@ public class ReviewRoundServiceImpl implements ReviewRoundService {
     public Integer determineNextRound(
             Long paperId
     ) {
-        return getCurrentRound(paperId) + 1;
+        return reviewRepository.findHighestReviewRound(paperId).orElse(0) + 1;
 
     }
 
@@ -28,7 +28,7 @@ public class ReviewRoundServiceImpl implements ReviewRoundService {
 
         return reviewRepository.findHighestReviewRound(
                 paperId
-        ).orElse(0) + 1;
+        ).orElse(1);
 
     }
 

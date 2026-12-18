@@ -172,7 +172,7 @@ public class ReviewController {
     @PreAuthorize("hasRole('REVIEWER')")
     @GetMapping("/me")
     public ResponseEntity<ApiResponse<PagedResponse<ReviewSummaryResponse>>> getAllPapers(
-            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "1") int page,
             @RequestParam(defaultValue = "10") int size,
             @RequestParam(defaultValue = "createdAt") String sortBy,
             @RequestParam(defaultValue = "desc") String sortDirection,
