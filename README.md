@@ -114,14 +114,14 @@ The service expects environment variables or application.yml properties typicall
 
 - AMQP / RabbitMQ
   - SPRING_RABBITMQ_HOST=rabbitmq
-  - SPRING_RABBITMQ_PORT=5672
+  - SPRING_RABBITMQ_PORT=yourPort
   - SPRING_RABBITMQ_USERNAME=guest
   - SPRING_RABBITMQ_PASSWORD=guest
 
 - MinIO (optional for attachments)
   - MINIO_ENDPOINT=http://minio:9000
-  - MINIO_ACCESS_KEY=minio
-  - MINIO_SECRET_KEY=minio123
+  - MINIO_ACCESS_KEY=yourAccessKey
+  - MINIO_SECRET_KEY=yourPassword
   - MINIO_BUCKET=review-attachments
 
 - Feign/Service endpoint overrides (if not using discovery)
